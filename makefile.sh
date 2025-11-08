@@ -1,0 +1,1 @@
+g++ -g main.cpp Core/*.cpp Player/*cpp -o main -lsfml-graphics -lsfml-window -lsfml-system
